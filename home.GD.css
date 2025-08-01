@@ -1,0 +1,226 @@
+/* General Body Styling */
+body {
+    background: linear-gradient(135deg, #a5d19f, #f04021);
+    color: #333;
+    font-family: "Host Grotesk", serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #041381, #04a2d8);
+    padding: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav .item {
+    color: #dcc73d;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+nav .item a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s;
+}
+
+nav .item a:hover {
+    color: #ffde59;
+}
+
+/* Header Section */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(145deg, #041381, #590d82);
+    color: white;
+    clip-path: polygon(0 0, 100% 0, 100% 80%, 0% 100%);
+    position: relative;
+}
+
+header h1 {
+    font-size: 4rem;
+    margin: 0;
+    animation: neon-flicker 1.5s infinite;
+}
+
+header h3 {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin: 16px 0;
+}
+
+header button {
+    background-color: #ffde59;
+    color: #041381;
+    font-size: 1.2rem;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+header button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Main Section */
+main {
+    padding: 40px 20px;
+}
+
+/* Game Features Section */
+.gameFeatures {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.gameFeatures article {
+    background: #fdfdfd;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gameFeatures article:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.gameFeatures h3 {
+    font-size: 1.8rem;
+    color: #041381;
+    margin-bottom: 16px;
+}
+
+.gameFeatures p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.gameFeatures figure {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.gameFeatures img {
+    max-width: 800px;
+    max-height: 600px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Game Section */
+.game article {
+    text-align: center;
+}
+
+.game h1 {
+    font-size: 2.5rem;
+    color: #590d82;
+    margin-bottom: 20px;
+}
+
+.game button {
+    background: #04a2d8;
+    color: white;
+    padding: 12px 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 25px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.game button:hover {
+    transform: translateY(-5px);
+    background-color: #590d82;
+}
+
+.game a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Star Rating */
+
+.review {
+    justify-content: center;
+}
+
+.review button {
+    background: none;
+    border: none;
+}
+
+.starRating {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.star {
+    font-size: 3rem;
+    color: #ffde59;
+    cursor: pointer;
+    transition: transform 0.2s, color 0.3s;
+}
+
+.star:hover {
+    transform: scale(1.2);
+    color: #ffff7d;
+}
+
+#submit {
+    background-color: #04a2d8;
+    padding: 12px 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 25px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Animations */
+@keyframes neon-flicker {
+
+    0%,
+    19%,
+    21%,
+    23%,
+    25%,
+    54%,
+    56%,
+    100% {
+        text-shadow: 0 0 2px #ffde59, 0 0 10px #ffde59, 0 0 20px #590d82, 0 0 30px #590d82;
+    }
+
+    20%,
+    24%,
+    55% {
+        text-shadow: 0 0 2px #590d82, 0 0 8px #590d82;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 3rem;
+    }
+
+    .gameFeatures {
+        flex-direction: column;
+    }
+}

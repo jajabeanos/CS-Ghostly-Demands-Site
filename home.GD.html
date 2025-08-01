@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Ghostly Demands</title>
+    <link rel="stylesheet" href="home.GD.css">
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <h3 class="item"><a href="#gameplay">The Game</a></h3>
+        <h3 class="item">Ghostly Demands</h3>
+
+    </nav>>
+
+    <header>
+        <h1>Ghostly Demands</h1>
+        <h3>A casual food restaurant management game </h3>
+        <button href="#gameFeatures">Discover</button>
+    </header>
+
+    <main>
+        <section class="gameFeatures" id="gameFeatures">
+            <article class="ghostchef">
+                <h3>MEET THE GHOST CHEF</h3>
+                <figure>
+                    <img src="C:\Users\Nur Natasha Najwa\OneDrive\Pictures\Screenshots\Screenshot 2024-11-18 222953.png"
+                        alt="Ghost Chef">
+                    <figcaption>First interaction with the Ghost Chef</figcaption>
+                </figure>
+                <h3>Don't worry, he won't kill! Just do what he says. Or else...</h3>
+            </article>
+
+        </section>
+
+        <section class="game">
+            <article id="gameplay">
+                <h1>Play The Game!</h1>
+                <iframe src="https://scratch.mit.edu/projects/1046590819/embed" allowtransparency="true" width="485"
+                    height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+                <br>
+                <button><a href="https://scratch.mit.edu/projects/1046590819">..Or on Scratch</a></button>
+            </article>
+
+            <br>
+            <hr><br>
+        </section>
+
+        <section class="review">
+            <h3>Submit A Game Review</h3>
+            <form action="https://api.web3forms.com/submit" method="POST">
+
+                <!-- Replace with your Access Key -->
+                <input type="hidden" name="access_key" value="219afe4b-98be-43fa-bd31-e899bc07d1c2">
+
+                <!-- Form Inputs. Each input must have a name="" attribute -->
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="review">Game Review</label><br>
+
+                <textarea id="review" name="review" placeholder="Enter your comments..."></textarea>
+
+                <label for="starRating" required></label>
+                <div class="starRating">
+                    <button class="star" id="1">&#9734;</button>
+                    <button class="star" id="2">&#9734;</button>
+                    <button class="star" id="3">&#9734;</button>
+                    <button class="star" id="4">&#9734;</button>
+                    <button class="star" id="5">&#9734;</button>
+                </div>
+                <input type="hidden" id="starRatingValue" name="rating" value="0">
+
+                <!-- Honeypot Spam Protection -->
+                <input type="hidden" name="botcheck" class="hidden" style="display: none;">
+
+                <!-- Custom Confirmation / Success Page -->
+                <!-- <input type="hidden" name="redirect" value="https://mywebsite.com/thanks.html"> -->
+
+                <button id="submit" type="submit">Submit Form</button>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="home.GD.js"></script>
+</body>
+
+</html>
